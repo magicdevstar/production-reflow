@@ -1,0 +1,25 @@
+{
+  "name": "production-reflow",
+  "version": "1.0.0",
+  "description": "Production schedule reflow system for manufacturing facilities",
+  "main": "dist/main.js",
+  "scripts": {
+    "start": "ts-node src/main.ts",
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "luxon": "^3.7.2",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/luxon": "^3.7.1",
+    "@types/node": "^25.3.5",
+    "ts-node": "^10.9.2",
+    "vitest": "^4.0.18"
+  }
+}
